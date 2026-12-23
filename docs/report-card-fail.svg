@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1116" viewBox="0 0 880 1116" role="img" aria-label="hege report card FAIL / 不合格 0/100">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fbf6ea"/>
+<stop offset="1" stop-color="#f3ead6"/>
+</linearGradient>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+<feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1c1915" flood-opacity="0.12"/>
+</filter>
+</defs>
+<rect width="880" height="1116" fill="#efe6d2"/>
+<rect x="22" y="22" width="836" height="1072" rx="22" fill="url(#paper)" filter="url(#cardShadow)"/>
+<rect x="22" y="22" width="836" height="12" rx="6" fill="#b42318"/>
+<text x="48" y="68" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#1c1915" text-anchor="start">hege</text>
+<text x="118" y="68" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#6b6256" text-anchor="start">quality gate</text>
+<text x="832" y="68" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#6b6256" text-anchor="end">report card</text>
+<circle cx="148" cy="188" r="78" fill="none" stroke="#b42318" stroke-width="6"/>
+<circle cx="148" cy="188" r="66" fill="none" stroke="#b42318" stroke-width="2"/>
+<text x="148" y="184" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#b42318" text-anchor="middle">不合格</text>
+<text x="148" y="214" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#b42318" text-anchor="middle" letter-spacing="2">FAIL</text>
+<text x="270" y="140" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#6b6256" text-anchor="start" letter-spacing="2">SCORE</text>
+<text x="270" y="188" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="56" font-weight="700" fill="#1c1915" text-anchor="start">0</text>
+<text x="360" y="188" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="22" font-weight="400" fill="#6b6256" text-anchor="start">/ 100</text>
+<text x="270" y="216" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#6b6256" text-anchor="start">minimum 75  ·  1 file(s)</text>
+<rect x="270" y="232" width="520" height="14" rx="7" fill="#e4d8c0"/>
+<rect x="270" y="232" width="0" height="14" rx="7" fill="#b42318"/>
+<text x="270" y="268" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c1915" text-anchor="start">samples/bad_ai_style.py</text>
+<text x="270" y="290" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#6b6256" text-anchor="start">languages: python   tests executed: no</text>
+<text x="48" y="330" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#1c1915" text-anchor="start">Findings by category</text>
+<rect x="48" y="360" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="376" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Placeholder code  ·  占位残留</text>
+<text x="812" y="376" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#a15c07" text-anchor="end">2</text>
+<rect x="48" y="388" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="404" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Swallowed exceptions  ·  吞掉异常</text>
+<text x="812" y="404" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#b42318" text-anchor="end">3</text>
+<rect x="48" y="416" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="432" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Invented names and APIs  ·  虚构依赖 / 幻觉 API</text>
+<text x="812" y="432" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#b42318" text-anchor="end">2</text>
+<rect x="48" y="444" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="460" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Hardcoded secrets  ·  硬编码密钥</text>
+<text x="812" y="460" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#9b1c1c" text-anchor="end">3</text>
+<rect x="48" y="472" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="488" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Syntax / parse  ·  语法 / 解析</text>
+<text x="812" y="488" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#8a8072" text-anchor="end">0</text>
+<rect x="48" y="500" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="516" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Insecure defaults  ·  不安全默认值</text>
+<text x="812" y="516" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#b42318" text-anchor="end">2</text>
+<rect x="48" y="528" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="544" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Error handling  ·  错误处理</text>
+<text x="812" y="544" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#a15c07" text-anchor="end">2</text>
+<rect x="48" y="556" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="572" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Complexity  ·  复杂度</text>
+<text x="812" y="572" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#8a8072" text-anchor="end">0</text>
+<rect x="48" y="584" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="600" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Maintainability  ·  可维护性</text>
+<text x="812" y="600" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#8a8072" text-anchor="end">0</text>
+<rect x="48" y="612" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="628" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">License  ·  许可证</text>
+<text x="812" y="628" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#8a8072" text-anchor="end">0</text>
+<rect x="48" y="640" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="656" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Tests  ·  测试</text>
+<text x="812" y="656" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#8a8072" text-anchor="end">0</text>
+<rect x="48" y="668" width="784" height="24" rx="6" fill="#f7f1e3"/>
+<text x="60" y="684" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c1915" text-anchor="start">Other  ·  其他</text>
+<text x="812" y="684" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#8a8072" text-anchor="end">0</text>
+<text x="48" y="724" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#1c1915" text-anchor="start">Top findings</text>
+<text x="60" y="754" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#9b1c1c" text-anchor="start">critical  hardcoded-api-token  samples/bad_ai_style.py:9</text>
+<text x="60" y="776" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#9b1c1c" text-anchor="start">critical  hardcoded-secret  samples/bad_ai_style.py:9</text>
+<text x="60" y="798" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#9b1c1c" text-anchor="start">critical  hardcoded-secret  samples/bad_ai_style.py:9</text>
+<text x="60" y="820" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#b42318" text-anchor="start">error  undefined-name  samples/bad_ai_style.py:14</text>
+<text x="60" y="842" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#b42318" text-anchor="start">error  shell-injection-risk  samples/bad_ai_style.py:19</text>
+<text x="60" y="864" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#b42318" text-anchor="start">error  insecure-pickle  samples/bad_ai_style.py:20</text>
+<text x="60" y="886" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#b42318" text-anchor="start">error  bare-except  samples/bad_ai_style.py:22</text>
+<text x="60" y="908" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#b42318" text-anchor="start">error  swallowed-exception  samples/bad_ai_style.py:22</text>
+<text x="60" y="930" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#6b6256" text-anchor="start">+ 6 more finding(s) in the HTML report</text>
+<text x="48" y="970" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#1c1915" text-anchor="start">Files</text>
+<text x="60" y="990" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f3a33" text-anchor="start">samples/bad_ai_style.py</text>
+<text x="48" y="1076" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#8a8072" text-anchor="start">hege 0.2.0  ·  MIT  ·  default mode parses code and does not execute it</text>
+</svg>

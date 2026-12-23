@@ -30,6 +30,7 @@ class CheckReport:
     score: int
     min_score: int
     files_checked: int
+    files: list[str] = field(default_factory=list)
     findings: list[Finding] = field(default_factory=list)
     reasons: list[str] = field(default_factory=list)
     languages: list[str] = field(default_factory=list)
@@ -45,6 +46,7 @@ class CheckReport:
             "score": self.score,
             "min_score": self.min_score,
             "files_checked": self.files_checked,
+            "files": self.files,
             "languages": self.languages,
             "tests_found": self.tests_found,
             "tests_ran": self.tests_ran,

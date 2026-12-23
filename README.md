@@ -1,10 +1,14 @@
 # hege
 
+![hege report card for an acceptable sample](docs/report-card-pass.png)
+
 **hege** is a local quality gate for source code. The name is the Chinese word **合格**: acceptable, fit to use.
 
 AI tools now write a large share of everyday code. The useful question is whether that code is acceptable. hege answers with deterministic checks that run on your machine, without a paid API.
 
 中文说明见 [README.zh-CN.md](README.zh-CN.md)。现有项目调研见 [docs/survey.md](docs/survey.md)。
+
+A failing sample produces a matching **不合格** card: [docs/report-card-fail.png](docs/report-card-fail.png).
 
 ## What “合格” means
 
@@ -64,6 +68,24 @@ hege path/to/project --min-score 80
 hege path/to/project --run-tests
 ```
 
+Write a shareable report card (SVG, PNG, single-file HTML, and Markdown):
+
+```bash
+hege report samples/acceptable.py --out hege-report
+hege report samples/bad_ai_style.py --out hege-report
+```
+
+`hege report` prints the Markdown summary on stdout, ready to paste into a pull request comment. It writes:
+
+| File | Contents |
+| --- | --- |
+| `hege-report.svg` | Report card image |
+| `hege-report.png` | Same card as PNG |
+| `hege-report.html` | Single-file HTML report |
+| `hege-report.md` | Markdown summary |
+
+The card shows 合格 / 不合格, the 0–100 score, findings grouped by category (placeholder code, swallowed exceptions, invented dependencies, hardcoded secrets, and the rest), and the file list.
+
 Exit codes:
 
 | Code | Meaning |
@@ -81,6 +103,29 @@ report = check_path("samples/acceptable.py")
 print(report.passed, report.score, report.reasons)
 ```
 
+## Agent skill
+
+Coding agents can self-check with [SKILL.md](SKILL.md) before saying the work is done.
+
+1. Copy or install the skill so the agent can read `SKILL.md`. A copy also lives at `.cursor/skills/hege/SKILL.md`.
+2. After changing Python, JavaScript, or TypeScript, run `hege report <path>`.
+3. If the verdict is 不合格, fix the blocking findings and run the report again.
+4. Include the Markdown summary and the report card in the final reply.
+5. Leave `--run-tests` off unless the user asked to execute tests and the code is trusted.
+
+Do not claim the work is done while hege still reports 不合格, unless the user explicitly accepts the remaining findings.
+
+## GitHub Action
+
+An example workflow lives at [examples/github-action/hege.yml](examples/github-action/hege.yml). It runs hege on pull requests, uploads the report card, and comments the Markdown summary.
+
+```bash
+mkdir -p .github/workflows
+cp examples/github-action/hege.yml .github/workflows/hege.yml
+```
+
+The job needs `pull-requests: write` to comment. Default mode parses the code and does not execute it. See [examples/github-action/README.md](examples/github-action/README.md).
+
 ## Samples
 
 | File | Expected result |
@@ -90,6 +135,11 @@ print(report.passed, report.score, report.reasons)
 | `samples/acceptable.js` | pass |
 | `samples/bad_ai_style.js` | fail |
 | `samples/acceptable.ts` | pass |
+
+Committed report cards:
+
+- Pass: [docs/report-card-pass.png](docs/report-card-pass.png), [docs/report-card-pass.svg](docs/report-card-pass.svg)
+- Fail: [docs/report-card-fail.png](docs/report-card-fail.png), [docs/report-card-fail.svg](docs/report-card-fail.svg)
 
 ```bash
 python -m unittest discover -s tests -v
@@ -104,6 +154,7 @@ python -m unittest discover -s tests -v
 - License checks look for pasted license text and SPDX markers. Use ScanCode or a legal review for a complete license audit.
 - `--run-tests` executes code. Use it only on code you trust.
 - The checker is heuristic. False positives and false negatives are both possible.
+- PNG export uses a local SVG rasterizer when one is available, and a built-in fallback otherwise.
 
 ## Survey
 

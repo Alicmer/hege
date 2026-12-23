@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hege"
-version = "0.1.0"
+version = "0.2.0"
 description = "Local quality gate that checks whether source code is acceptable (合格)."
 readme = "README.md"
 requires-python = ">=3.10"

@@ -12,6 +12,15 @@ from hege.models import SEVERITY_ORDER, CheckReport, Finding
 from hege.scoring import score_findings, verdict
 
 
+def _display_file(source: Path, target: Path) -> str:
+    if target.is_dir():
+        try:
+            return str(source.resolve().relative_to(target.resolve()))
+        except ValueError:
+            return str(source)
+    return str(target)
+
+
 def check_path(
     target: str | Path,
     *,
@@ -34,6 +43,7 @@ def check_path(
             score=0,
             min_score=min_score,
             files_checked=0,
+            files=[],
             findings=[finding],
             reasons=["Path does not exist."],
         )
@@ -42,6 +52,7 @@ def check_path(
     root = path if path.is_dir() else path.parent
     findings: list[Finding] = []
     languages: set[str] = set()
+    files = [_display_file(source, path) for source in sources]
 
     if not sources:
         findings.append(
@@ -76,6 +87,7 @@ def check_path(
         score=score,
         min_score=min_score,
         files_checked=len(sources),
+        files=files,
         findings=findings,
         reasons=reasons,
         languages=sorted(languages),

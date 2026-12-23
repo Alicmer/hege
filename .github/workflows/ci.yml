@@ -28,3 +28,11 @@ jobs:
           status=$?
           set -e
           test "$status" -eq 1
+      - name: Report card for the acceptable sample
+        run: hege report samples/acceptable.py --out /tmp/hege-report
+      - name: Report card files exist
+        run: |
+          test -f /tmp/hege-report/hege-report.svg
+          test -f /tmp/hege-report/hege-report.png
+          test -f /tmp/hege-report/hege-report.html
+          test -f /tmp/hege-report/hege-report.md
