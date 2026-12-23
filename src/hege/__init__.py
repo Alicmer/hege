@@ -4,4 +4,4 @@ from hege.engine import check_path
 from hege.models import CheckReport, Finding
 
 __all__ = ["CheckReport", "Finding", "check_path"]
-__version__ = "0.1.0"
+__version__ = "0.2.0"
